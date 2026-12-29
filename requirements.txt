@@ -1,0 +1,6 @@
+# Python 3.13.18, run on CPU (1 thread); the installed torch build was 2.15.0+cu132, CUDA not used
+torch==2.15.0
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2
+ipykernel==7.4.0
